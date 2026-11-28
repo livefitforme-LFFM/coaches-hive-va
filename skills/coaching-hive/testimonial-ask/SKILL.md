@@ -2,7 +2,7 @@
 name: testimonial-ask
 description: Use right after a client shares a win. Drafts a short ask for a testimonial or review, with 3 easy questions.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
