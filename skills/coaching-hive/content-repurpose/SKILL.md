@@ -2,7 +2,7 @@
 name: content-repurpose
 description: Use when the coach shares a video, voice note, call transcript or post. Turns it into a short-form post, a carousel outline, an email and 3 hooks in the coach's voice.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
