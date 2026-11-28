@@ -2,7 +2,7 @@
 name: client-onboarding
 description: Use when a new client pays or signs. Drafts the welcome message, the onboarding checklist and the first-week touch points from the coach's client process.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
