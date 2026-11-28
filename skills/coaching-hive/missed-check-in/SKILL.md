@@ -2,7 +2,7 @@
 name: missed-check-in
 description: Use when a client misses a check-in or goes quiet for 7+ days. Drafts a warm nudge and marks the client at risk.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
