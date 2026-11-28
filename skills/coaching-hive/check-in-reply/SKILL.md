@@ -2,7 +2,7 @@
 name: check-in-reply
 description: Use when a client sends a weekly check-in, progress update or question. Drafts a reply that celebrates wins, answers questions from the second brain, and flags anything the coach must see.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
