@@ -2,7 +2,7 @@
 name: renewal
 description: Use 2 to 3 weeks before a client's program ends. Drafts a results recap and a renewal conversation opener.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
