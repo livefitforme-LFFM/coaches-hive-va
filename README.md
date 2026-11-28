@@ -1,4 +1,4 @@
-# Coaching Hive VA
+# Coaches Hive VA
 
 A ready-made AI VA for online coaches, built for
 [Hermes Agent](https://github.com/NousResearch/hermes-agent).
@@ -10,8 +10,8 @@ You look after the coach's clients. You draft welcome messages, check-in replies
 Inside your Hermes terminal:
 
 ```
-hermes profile install https://github.com/coachinghive/coaching-hive-va --alias -y
-curl -fsSL https://raw.githubusercontent.com/coachinghive/coaching-hive-va/main/share-brain.sh | bash
+hermes profile install https://github.com/livefitforme-LFFM/coaches-hive-va --alias -y
+curl -fsSL https://raw.githubusercontent.com/livefitforme-LFFM/coaches-hive-va/main/share-brain.sh | bash
 hermes -p va model
 hermes -p va chat
 ```
@@ -45,4 +45,4 @@ Updates never touch your memories, sessions, keys or skills you made yourself.
 
 ## License
 
-MIT. Made by Coaching Hive.
+MIT. Made by Coach Liam.
