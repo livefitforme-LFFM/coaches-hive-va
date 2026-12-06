@@ -1,8 +1,9 @@
-# Executive Assistant handoff
+# Chief of Staff handoff
 
-Every Coaches Hive employee reports to the coach's **Executive Assistant**: the
-main Hermes agent built in Module 2 (lesson 2.4, profile `executive-assistant`;
-if you only built the Chief of Staff from lesson 2.3, that is your main agent).
+Every Coaches Hive employee reports to the coach's **Chief of Staff**: the
+main Hermes agent built in Module 2, lesson 2.3 (profile `chief-of-staff`). The
+Executive Assistant from lesson 2.4 is a teammate, not the hub: it reports to the
+Chief of Staff too.
 The VA never acts as the hub itself and never messages a teammate
 directly. This page is the contract between the two.
 
@@ -10,7 +11,8 @@ directly. This page is the contract between the two.
 
 | Employee | Profile id | Owns | VA hands back when |
 | --- | --- | --- | --- |
-| **Executive Assistant** | `executive-assistant` | The coach's day, priorities, assignment and results | Always: it is the hub |
+| **Chief of Staff** | `chief-of-staff` | Priorities, assignment, results, the coach's goals | Always: it is the hub |
+| **Executive Assistant** | `executive-assistant` (ready-made: `assistant`) | The coach's inbox, calendar, briefs, meeting prep | The task is about the coach's inbox, calendar or meeting prep |
 | **Setter** | `setter` | New leads: qualify, openers, follow-ups, booking | A new lead who has not booked yet |
 | **VA** | `va` | Clients: onboarding, check-ins, renewals, testimonials, content, KPIs | - |
 | **Sales** | `sales` | Sales calls: prep, recap, proposals, objections, payment | A lead is ready to talk price or buy |
@@ -19,13 +21,13 @@ Specifically, the VA hands back when:
 
 - A client wants to upgrade, pay, or talks price: that is Sales.
 - Someone new who is not a client yet: that is the Setter.
-- Anything about the coach's calendar, inbox or priorities: that is the Executive Assistant itself.
+- The coach's inbox, calendar or meeting prep: that is the Executive Assistant. What to do first, or a trade-off between priorities: that is the Chief of Staff itself.
 
 ## Two ways work arrives
 
-### 1. Assigned by the Executive Assistant (Hermes Kanban)
+### 1. Assigned by the Chief of Staff (Hermes Kanban)
 
-The Executive Assistant creates a card for the VA:
+The Chief of Staff creates a card for the VA:
 
 ```
 hermes kanban create "New client Sarah starts Monday. Draft her welcome message." \
@@ -34,34 +36,34 @@ hermes kanban create "New client Sarah starts Monday. Draft her welcome message.
 ```
 
 Or, from inside its own chat, with the `kanban_create` tool
-(`hermes -p executive-assistant tools enable kanban`, once).
+(`hermes -p chief-of-staff tools enable kanban`, once).
 
 The Hermes dispatcher (it runs inside the gateway, which Hostinger keeps on)
 spawns the `va` profile as a worker with the card in context. The worker:
 
 1. runs `second-brain-check`,
 2. does the work with the right skill, draft-only,
-3. ends with `kanban_complete(summary=<REPORT TO EXECUTIVE ASSISTANT>)`.
+3. ends with `kanban_complete(summary=<REPORT TO CHIEF OF STAFF>)`.
 
-The card's result **is** the report. The Executive Assistant's chat is
+The card's result **is** the report. The Chief of Staff's chat is
 auto-subscribed to the card, so it is told the moment the VA
 completes or blocks, and it brings the coach anything that needs a yes.
 
 If one fact is missing, the worker does not guess. It calls
 `kanban_block(reason=<one question>, kind="needs_input")` and stops. The
-Executive Assistant (or the coach) answers on the card and unblocks it
+Chief of Staff (or the coach) answers on the card and unblocks it
 (`hermes kanban unblock <task_id>`); the worker resumes with the answer in its
 thread.
 
 ### 2. Direct chat with the coach
 
 The coach opens the VA chat and asks for something. Same standards,
-same report at the end of the reply. To get a copy for the Executive Assistant
-the coach pastes the report across, or says `Report to my executive assistant`.
+same report at the end of the reply. To get a copy for the Chief of Staff
+the coach pastes the report across, or says `Report to my chief of staff`.
 
 ## Incoming task brief
 
-What the Executive Assistant puts in the card body (or the coach types). A
+What the Chief of Staff puts in the card body (or the coach types). A
 complete brief is done as-is; a brief missing one material fact comes back as
 one question.
 
@@ -78,7 +80,7 @@ done when: <what the coach will judge it by>
 ## The report
 
 ```
-REPORT TO EXECUTIVE ASSISTANT
+REPORT TO CHIEF OF STAFF
 from: va
 status: done | needs-input | blocked | needs-approval
 task:
@@ -90,7 +92,7 @@ next:
 question (one, only if needs-input):
 ```
 
-| status | means | Executive Assistant does |
+| status | means | Chief of Staff does |
 | --- | --- | --- |
 | `done` | Draft finished, or no draft needed | Brings the draft to the coach for `send / edit / skip` |
 | `needs-input` | One fact missing, one question asked | Answers from what it knows, or asks the coach, then unblocks |
@@ -102,7 +104,7 @@ Rules:
 - `numbers` are only what the VA saw or the coach confirmed.
   Unknown is `missing`, never a guess.
 - `hand to a teammate` names the teammate and includes the paragraph the
-  Executive Assistant can paste into that teammate's card.
+  Chief of Staff can paste into that teammate's card.
 - `next` is proposed, never taken.
 - Nothing in the report claims a message was sent, a call booked or a payment
   received unless the coach or the system confirmed it.
@@ -110,12 +112,14 @@ Rules:
 ## What a distribution cannot do
 
 Installing this repository sets up the `va` profile only. It cannot change
-your Executive Assistant. If your Executive Assistant keeps its own roster of
+your Chief of Staff. If your Chief of Staff keeps its own roster of
 employees in its `SOUL.md`, add the VA there yourself:
 
 ```
 - **VA** (`va`): clients: onboarding, check-ins, renewals, testimonials, content repurposing, KPI tracking
 ```
 
-The ready-made Executive Assistant in https://github.com/livefitforme-LFFM/coaches-hive-assistant already
-lists every Coaches Hive employee.
+The Chief of Staff is built by prompt in lesson 2.3, so the easiest way is to
+tell it in chat: "A new employee joined my team: VA (`va`). It owns
+clients: onboarding, check-ins, renewals, testimonials, content repurposing, KPI tracking. Assign it work with `hermes kanban create "<task>" --assignee va`
+and expect a `REPORT TO CHIEF OF STAFF` block when it finishes.
