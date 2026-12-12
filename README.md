@@ -10,7 +10,7 @@ You look after the coach's clients. You draft welcome messages, check-in replies
 - **Author:** Coach Liam (Live Fit For Me)
 - **License:** MIT
 - **Profile id:** `va` · **Display name:** VA
-- **Version:** 1.4.0
+- **Version:** 1.5.0
 - **Coaches Hive lesson:** 4.2 Your AI VA Employee
 
 ## Who it's for
@@ -185,6 +185,7 @@ Full details: [docs/chief-of-staff-handoff.md](docs/chief-of-staff-handoff.md).
 - Someone new who is not a client yet: that is the Setter.
 - A new email sequence, ad, landing page, content calendar or campaign from scratch: that is Marketing. You repurpose what the coach already made.
 - A client portal, tracker, form, automation or app to build or fix: that is the Developer. You spot the need and write the brief.
+- Scripts, hooks, filming briefs, video edits, captions for a new video, or social analytics: that is Social Media. You repurpose written content the coach already made; it makes new social content.
 - The coach's inbox, calendar or meeting prep: that is the Executive Assistant. What to do first, or a trade-off between priorities: that is the Chief of Staff itself.
 
 It never messages a teammate on its own. It names the teammate in the report and
@@ -223,6 +224,7 @@ your Chief of Staff routes it.
 | **Sales** | `sales` | sales calls: prep, recap, proposals, objections, payment follow-up |
 | **Marketing** | `marketing` | marketing: strategy, brand voice, copy, email sequences, content calendars, ads planning, funnel and website CRO analysis, reports (lesson 4.4) |
 | **Developer** | `developer` | product and engineering: plans, builds, tests, debugs, reviews and documents apps, websites, landing pages, automations, integrations and AI tools, locally and read-only against GitHub (lesson 4.5) |
+| **Social Media** | `social-media` | organic social: niche research, content pillars, ideas, hooks, scripts, filming briefs, edit plans, local video editing and rendering, platform packaging, repurposing, performance analysis, outlier research and remixes, creator coaching. Never posts (lesson 4.6) |
 
 Each employee is its own repository and is installed the same way. The VA
 works alone too: if a teammate is not installed yet, it says so and gives you the
@@ -235,6 +237,7 @@ finished draft to use yourself.
 | Sales | https://github.com/livefitforme-LFFM/coaches-hive-sales |
 | Marketing | https://github.com/livefitforme-LFFM/coaches-hive-marketing |
 | Developer | https://github.com/livefitforme-LFFM/coaches-hive-developer |
+| Social Media | https://github.com/livefitforme-LFFM/coaches-hive-social-media |
 
 Your Chief of Staff (lesson 2.3) and Executive Assistant (lesson 2.4) are built
 by prompt in Module 2, not installed from a repository.
