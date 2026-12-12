@@ -17,12 +17,14 @@ directly. This page is the contract between the two.
 | **VA** | `va` | Clients: onboarding, check-ins, renewals, testimonials, content, KPIs | - |
 | **Sales** | `sales` | Sales calls: prep, recap, proposals, objections, payment | A lead is ready to talk price or buy |
 | **Marketing** | `marketing` | Marketing: strategy, voice, copy, email, content, ads planning, funnel and CRO analysis, reports | Something needs writing or planning for an audience, not one person |
+| **Developer** | `developer` | Product and engineering: plans, builds, tests, reviews and documents apps, sites, automations, integrations and AI tools | Something needs building or fixing: a tool, form, tracker, automation, integration or website change |
 
 Specifically, the VA hands back when:
 
 - A client wants to upgrade, pay, or talks price: that is Sales.
 - Someone new who is not a client yet: that is the Setter.
 - A new email sequence, ad, landing page, content calendar or campaign from scratch: that is Marketing. You repurpose what the coach already made.
+- A client portal, tracker, form, automation or app to build or fix: that is the Developer. You spot the need and write the brief.
 - The coach's inbox, calendar or meeting prep: that is the Executive Assistant. What to do first, or a trade-off between priorities: that is the Chief of Staff itself.
 
 ## Two ways work arrives
