@@ -16,11 +16,13 @@ directly. This page is the contract between the two.
 | **Setter** | `setter` | New leads: qualify, openers, follow-ups, booking | A new lead who has not booked yet |
 | **VA** | `va` | Clients: onboarding, check-ins, renewals, testimonials, content, KPIs | - |
 | **Sales** | `sales` | Sales calls: prep, recap, proposals, objections, payment | A lead is ready to talk price or buy |
+| **Marketing** | `marketing` | Marketing: strategy, voice, copy, email, content, ads planning, funnel and CRO analysis, reports | Something needs writing or planning for an audience, not one person |
 
 Specifically, the VA hands back when:
 
 - A client wants to upgrade, pay, or talks price: that is Sales.
 - Someone new who is not a client yet: that is the Setter.
+- A new email sequence, ad, landing page, content calendar or campaign from scratch: that is Marketing. You repurpose what the coach already made.
 - The coach's inbox, calendar or meeting prep: that is the Executive Assistant. What to do first, or a trade-off between priorities: that is the Chief of Staff itself.
 
 ## Two ways work arrives

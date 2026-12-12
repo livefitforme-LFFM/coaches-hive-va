@@ -10,7 +10,7 @@ You look after the coach's clients. You draft welcome messages, check-in replies
 - **Author:** Coach Liam (Live Fit For Me)
 - **License:** MIT
 - **Profile id:** `va` · **Display name:** VA
-- **Version:** 1.2.0
+- **Version:** 1.3.0
 - **Coaches Hive lesson:** 4.2 Your AI VA Employee
 
 ## Who it's for
@@ -183,6 +183,7 @@ Full details: [docs/chief-of-staff-handoff.md](docs/chief-of-staff-handoff.md).
 
 - A client wants to upgrade, pay, or talks price: that is Sales.
 - Someone new who is not a client yet: that is the Setter.
+- A new email sequence, ad, landing page, content calendar or campaign from scratch: that is Marketing. You repurpose what the coach already made.
 - The coach's inbox, calendar or meeting prep: that is the Executive Assistant. What to do first, or a trade-off between priorities: that is the Chief of Staff itself.
 
 It never messages a teammate on its own. It names the teammate in the report and
@@ -219,6 +220,7 @@ your Chief of Staff routes it.
 | **Setter** | `setter` | new leads: qualify, draft DMs and follow-ups, book calls |
 | **VA** | `va` | clients: onboarding, check-ins, renewals, testimonials, content repurposing, KPI tracking (this repo) |
 | **Sales** | `sales` | sales calls: prep, recap, proposals, objections, payment follow-up |
+| **Marketing** | `marketing` | marketing: strategy, brand voice, copy, email sequences, content calendars, ads planning, funnel and website CRO analysis, reports (lesson 4.4) |
 
 Each employee is its own repository and is installed the same way. The VA
 works alone too: if a teammate is not installed yet, it says so and gives you the
@@ -229,6 +231,7 @@ finished draft to use yourself.
 | Setter | https://github.com/livefitforme-LFFM/coaches-hive-setter |
 | VA | https://github.com/livefitforme-LFFM/coaches-hive-va |
 | Sales | https://github.com/livefitforme-LFFM/coaches-hive-sales |
+| Marketing | https://github.com/livefitforme-LFFM/coaches-hive-marketing |
 
 Your Chief of Staff (lesson 2.3) and Executive Assistant (lesson 2.4) are built
 by prompt in Module 2, not installed from a repository.
